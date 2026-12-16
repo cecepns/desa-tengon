@@ -1,0 +1,265 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root,
+  [data-theme="green-gradient"] {
+    --theme-primary: #16a34a;
+    --theme-primary-dark: #15803d;
+    --theme-primary-darker: #14532d;
+    --theme-light: #dcfce7;
+    --theme-lighter: #f0fdf4;
+    --theme-accent-rgba: rgba(22, 163, 74, 0.08);
+    --theme-accent-dark-rgba: rgba(21, 128, 61, 0.08);
+  }
+
+  [data-theme="blue-gradient"] {
+    --theme-primary: #2563eb;
+    --theme-primary-dark: #1d4ed8;
+    --theme-primary-darker: #1e3a8a;
+    --theme-light: #dbeafe;
+    --theme-lighter: #eff6ff;
+    --theme-accent-rgba: rgba(37, 99, 235, 0.08);
+    --theme-accent-dark-rgba: rgba(29, 78, 216, 0.08);
+  }
+
+  [data-theme="teal-gradient"] {
+    --theme-primary: #0d9488;
+    --theme-primary-dark: #0f766e;
+    --theme-primary-darker: #134e4a;
+    --theme-light: #ccfbf1;
+    --theme-lighter: #f0fdfa;
+    --theme-accent-rgba: rgba(13, 148, 136, 0.08);
+    --theme-accent-dark-rgba: rgba(15, 118, 110, 0.08);
+  }
+
+  [data-theme="emerald-solid"] {
+    --theme-primary: #059669;
+    --theme-primary-dark: #059669;
+    --theme-primary-darker: #047857;
+    --theme-light: #d1fae5;
+    --theme-lighter: #ecfdf5;
+    --theme-accent-rgba: rgba(5, 150, 105, 0.08);
+    --theme-accent-dark-rgba: rgba(4, 120, 87, 0.08);
+  }
+
+  [data-theme="red-gradient"] {
+    --theme-primary: #dc2626;
+    --theme-primary-dark: #b91c1c;
+    --theme-primary-darker: #7f1d1d;
+    --theme-light: #fee2e2;
+    --theme-lighter: #fef2f2;
+    --theme-accent-rgba: rgba(220, 38, 38, 0.08);
+    --theme-accent-dark-rgba: rgba(185, 28, 28, 0.08);
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    background-color: var(--theme-primary);
+    @apply text-white px-6 py-3 rounded-lg font-medium transition-all duration-200 shadow-md hover:shadow-lg hover:opacity-95;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-200 hover:bg-gray-300 text-gray-800 px-6 py-3 rounded-lg font-medium transition-colors duration-200;
+  }
+  
+  .card {
+    @apply bg-white/90 backdrop-blur-sm rounded-xl shadow-md hover:shadow-lg transition-all duration-200 border border-white/20;
+  }
+  
+  .card-dark {
+    @apply bg-primary-800/90 backdrop-blur-sm rounded-xl shadow-md hover:shadow-lg transition-all duration-200 border border-primary-700/50;
+  }
+  
+  .section-gradient {
+    background: linear-gradient(135deg, var(--theme-lighter) 0%, var(--theme-light) 100%);
+  }
+  
+  .section-pattern {
+    background-image: 
+      radial-gradient(circle at 25% 25%, var(--theme-accent-rgba) 0%, transparent 50%),
+      radial-gradient(circle at 75% 75%, var(--theme-accent-dark-rgba) 0%, transparent 50%);
+  }
+  
+  .red-gradient {
+    background: linear-gradient(135deg, var(--theme-primary) 0%, var(--theme-primary-dark) 50%, var(--theme-primary-darker) 100%);
+  }
+  
+  .green-gradient {
+    background: linear-gradient(135deg, var(--theme-primary) 0%, var(--theme-primary-dark) 50%, var(--theme-primary-darker) 100%);
+  }
+  
+  .green-orange-gradient {
+    background: linear-gradient(135deg, var(--theme-primary) 0%, var(--theme-primary-dark) 40%, var(--theme-primary-darker) 100%);
+  }
+  
+  .green-light-gradient {
+    background: linear-gradient(135deg, var(--theme-lighter) 0%, var(--theme-light) 100%);
+  }
+  
+  .orange-accent-gradient {
+    background: linear-gradient(135deg, #f97316 0%, #ea580c 50%, #c2410c 100%);
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition-colors duration-200;
+  }
+}
+
+/* AOS Animation Overrides */
+[data-aos] {
+  pointer-events: none;
+}
+
+[data-aos].aos-animate {
+  pointer-events: auto;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* React Quill Custom Styles */
+.ql-editor {
+  min-height: 200px;
+}
+
+.ql-toolbar {
+  border-top: 1px solid #ccc;
+  border-left: 1px solid #ccc;
+  border-right: 1px solid #ccc;
+}
+
+.ql-container {
+  border-bottom: 1px solid #ccc;
+  border-left: 1px solid #ccc;
+  border-right: 1px solid #ccc;
+}
+
+/* Swiper Navigation & Pagination Overrides */
+.swiper {
+  --swiper-navigation-size: 18px;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  background: rgba(0, 0, 0, 0.35);
+  color: #fff;
+  backdrop-filter: blur(2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Position adjustments for hero banner */
+.swiper-button-prev {
+  left: 16px;
+}
+
+.swiper-button-next {
+  right: 16px;
+}
+
+/* Pagination Dots */
+.swiper-pagination {
+  bottom: 16px !important;
+}
+
+.swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.6);
+  opacity: 1;
+  transition: all 200ms ease;
+}
+
+.swiper-pagination-bullet:hover {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.swiper-pagination-bullet-active {
+  width: 20px;
+  border-radius: 9999px;
+  background: #ffffff;
+}
+
+/* Responsive tweaks */
+@media (max-width: 640px) {
+  .swiper-button-prev,
+  .swiper-button-next {
+    width: 36px;
+    height: 36px;
+    --swiper-navigation-size: 14px;
+  }
+
+  .swiper-pagination {
+    bottom: 10px !important;
+  }
+}
+
+/* Clean Swiper pagination dots so they don't overlap banner text on mobile */
+.swiper-pagination {
+  bottom: 10px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  width: auto !important;
+  display: inline-flex !important;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(4px);
+}
+
+.swiper-pagination-bullet {
+  width: 7px !important;
+  height: 7px !important;
+  margin: 0 !important;
+  background: rgba(255, 255, 255, 0.6) !important;
+  opacity: 1 !important;
+  transition: all 0.2s ease;
+}
+
+.swiper-pagination-bullet-active {
+  width: 18px !important;
+  border-radius: 9999px !important;
+  background: #ffffff !important;
+}
