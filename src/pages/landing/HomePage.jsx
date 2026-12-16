@@ -596,11 +596,11 @@ const HomePage = () => {
                       </div>
                     )}
                   </div>
-                  <div className="orange-accent-gradient p-4 h-24 md:h-auto flex flex-col items-center justify-center">
-                    <h4 className="text-sm md:text-xl font-semibold text-white font-bold text-center line-clamp-1 mb-2">
+                  <div className="orange-accent-gradient py-2.5 px-3 flex flex-col items-center justify-center">
+                    <h4 className="text-sm md:text-lg font-bold text-white text-center line-clamp-1 mb-0.5">
                       {m.name}
                     </h4>
-                    <p className="text-xs md:text-sm text-white/90 text-center">{m.position}</p>
+                    <p className="text-xs md:text-sm text-white/90 text-center line-clamp-1">{m.position}</p>
                   </div>
                 </div>
               ))}
