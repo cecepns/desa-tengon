@@ -42,7 +42,7 @@ const ProfilePage = () => {
   return (
     <div className="pt-20 md:pt-24">
       {/* Header Section */}
-      <section className="bg-gradient-to-r from-primary-600 to-primary-800 text-white py-24">
+      <section className="green-gradient text-white py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center" data-aos="fade-up">
             <h1 className="text-4xl lg:text-5xl font-bold mb-4">
@@ -405,12 +405,12 @@ const ProfilePage = () => {
           <div
             data-aos="fade-up"
             data-aos-delay="100"
-            className="rounded-lg overflow-hidden shadow"
+            className="relative w-full h-[320px] sm:h-[480px] rounded-lg overflow-hidden shadow"
           >
             <iframe 
               src="https://maps.google.com/maps?q=Desa+Tengon,+Kecamatan+Air+Besar,+Kabupaten+Landak,+Kalimantan+Barat&t=&z=13&ie=UTF8&iwloc=&output=embed"
-              className="w-full h-[320px] sm:h-[480px] block"
-              style={{ border: 0 }} 
+              className="w-full h-full block"
+              style={{ border: 0, width: '100%', height: '100%' }} 
               allowFullScreen="" 
               loading="lazy" 
               referrerPolicy="no-referrer-when-downgrade"

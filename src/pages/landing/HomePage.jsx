@@ -551,11 +551,11 @@ const HomePage = () => {
               Lokasi dan batas wilayah perkiraan. Akan diperbarui dengan data resmi.
             </p>
           </div>
-          <div data-aos="fade-up" data-aos-delay="100" className="rounded-lg overflow-hidden shadow-2xl border-4 border-white">
+          <div data-aos="fade-up" data-aos-delay="100" className="relative w-full h-[320px] sm:h-[480px] rounded-lg overflow-hidden shadow-2xl border-4 border-white">
             <iframe 
               src="https://maps.google.com/maps?q=Desa+Tengon,+Kecamatan+Air+Besar,+Kabupaten+Landak,+Kalimantan+Barat&t=&z=13&ie=UTF8&iwloc=&output=embed"
-              className="w-full h-[320px] sm:h-[480px] block"
-              style={{ border: 0 }} 
+              className="w-full h-full block"
+              style={{ border: 0, width: '100%', height: '100%' }} 
               allowFullScreen="" 
               loading="lazy" 
               referrerPolicy="no-referrer-when-downgrade"
@@ -800,7 +800,7 @@ const HomePage = () => {
 
           {apbData && (apbData.incomeTotal > 0 || apbData.expenditureTotal > 0) && (
             <div className="mt-8 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="300">
-              <div className="bg-gradient-to-r from-primary-600 to-primary-700 rounded-2xl shadow-xl p-6 text-white">
+              <div className="green-gradient rounded-2xl shadow-xl p-6 text-white">
                 <div className="text-center">
                   <h4 className="text-lg font-semibold mb-2">Ringkasan APB Desa {apbData.year}</h4>
                   <div className="grid md:grid-cols-2 gap-4 text-center">

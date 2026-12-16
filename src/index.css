@@ -6,13 +6,13 @@
 @layer base {
   :root,
   [data-theme="green-gradient"] {
-    --theme-primary: #16a34a;
-    --theme-primary-dark: #15803d;
-    --theme-primary-darker: #14532d;
+    --theme-primary: #15803d;
+    --theme-primary-dark: #166534;
+    --theme-primary-darker: #0f3f24;
     --theme-light: #dcfce7;
     --theme-lighter: #f0fdf4;
-    --theme-accent-rgba: rgba(22, 163, 74, 0.08);
-    --theme-accent-dark-rgba: rgba(21, 128, 61, 0.08);
+    --theme-accent-rgba: rgba(21, 128, 61, 0.08);
+    --theme-accent-dark-rgba: rgba(22, 101, 52, 0.08);
   }
 
   [data-theme="blue-gradient"] {
@@ -109,7 +109,7 @@
   }
   
   .orange-accent-gradient {
-    background: linear-gradient(135deg, #f97316 0%, #ea580c 50%, #c2410c 100%);
+    background: linear-gradient(135deg, var(--theme-primary) 0%, var(--theme-primary-dark) 50%, var(--theme-primary-darker) 100%);
   }
   
   .input-field {

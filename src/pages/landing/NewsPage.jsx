@@ -39,7 +39,7 @@ export default function NewsPage() {
 
   return (
     <div className="pt-20 md:pt-24 pb-12">
-      <section className="bg-gradient-to-r from-primary-600 to-primary-800 text-white py-24">
+      <section className="green-gradient text-white py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center" data-aos="fade-up">
             <h1 className="text-4xl lg:text-5xl font-bold mb-4">Berita Desa</h1>

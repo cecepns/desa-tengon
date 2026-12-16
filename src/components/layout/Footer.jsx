@@ -51,7 +51,7 @@ const Footer = () => {
                   href={contactSettings.facebook_url} 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="text-gray-300 hover:text-primary-400 transition-colors duration-200"
+                  className="text-gray-300 hover:text-gray-300 transition-colors duration-200"
                 >
                   <Facebook size={20} />
                 </a>
@@ -61,7 +61,7 @@ const Footer = () => {
                   href={contactSettings.instagram_url} 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="text-gray-300 hover:text-primary-400 transition-colors duration-200"
+                  className="text-gray-300 hover:text-gray-300 transition-colors duration-200"
                 >
                   <Instagram size={20} />
                 </a>
@@ -71,7 +71,7 @@ const Footer = () => {
                   href={contactSettings.youtube_url} 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="text-gray-300 hover:text-primary-400 transition-colors duration-200"
+                  className="text-gray-300 hover:text-gray-300 transition-colors duration-200"
                 >
                   <Youtube size={20} />
                 </a>
@@ -84,27 +84,27 @@ const Footer = () => {
             <h4 className="text-lg font-semibold mb-4">Menu</h4>
             <ul className="space-y-2">
               <li>
-                <Link to="/" className="text-gray-300 hover:text-primary-400 transition-colors duration-200">
+                <Link to="/" className="text-gray-300 hover:text-gray-300 transition-colors duration-200">
                   Beranda
                 </Link>
               </li>
               <li>
-                <Link to="/profil" className="text-gray-300 hover:text-primary-400 transition-colors duration-200">
+                <Link to="/profil" className="text-gray-300 hover:text-gray-300 transition-colors duration-200">
                   Profil Desa
                 </Link>
               </li>
               <li>
-                <Link to="/infografis" className="text-gray-300 hover:text-primary-400 transition-colors duration-200">
+                <Link to="/infografis" className="text-gray-300 hover:text-gray-300 transition-colors duration-200">
                   Infografis
                 </Link>
               </li>
               <li>
-                <Link to="/berita" className="text-gray-300 hover:text-primary-400 transition-colors duration-200">
+                <Link to="/berita" className="text-gray-300 hover:text-gray-300 transition-colors duration-200">
                   Berita
                 </Link>
               </li>
               <li>
-                <Link to="/belanja" className="text-gray-300 hover:text-primary-400 transition-colors duration-200">
+                <Link to="/belanja" className="text-gray-300 hover:text-gray-300 transition-colors duration-200">
                   Belanja
                 </Link>
               </li>
@@ -116,7 +116,7 @@ const Footer = () => {
             <h4 className="text-lg font-semibold mb-4">Kontak</h4>
             <div className="space-y-3">
               <div className="flex items-start space-x-3">
-                <MapPin size={18} className="text-primary-400 mt-1 flex-shrink-0" />
+                <MapPin size={18} className="text-gray-300 mt-1 flex-shrink-0" />
                 <p className="text-gray-300 text-sm">
                   {contactSettings.address ? contactSettings.address.split('\n').map((line, index) => (
                     <span key={index}>
@@ -127,11 +127,11 @@ const Footer = () => {
                 </p>
               </div>
               <div className="flex items-center space-x-3">
-                <Phone size={18} className="text-primary-400 flex-shrink-0" />
+                <Phone size={18} className="text-gray-300 flex-shrink-0" />
                 <p className="text-gray-300 text-sm">{contactSettings.phone || "Nomor telepon belum diisi"}</p>
               </div>
               <div className="flex items-center space-x-3">
-                <Mail size={18} className="text-primary-400 flex-shrink-0" />
+                <Mail size={18} className="text-gray-300 flex-shrink-0" />
                 <p className="text-gray-300 text-sm">{contactSettings.email || "Email belum diisi"}</p>
               </div>
             </div>
