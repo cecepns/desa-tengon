@@ -554,10 +554,10 @@ const HomePage = () => {
           <div className="relative w-full h-[320px] sm:h-[480px] rounded-lg overflow-hidden shadow-2xl border-4 border-white">
             <iframe 
               src="https://maps.google.com/maps?q=Desa+Tengon,+Kecamatan+Air+Besar,+Kabupaten+Landak,+Kalimantan+Barat&t=&z=13&ie=UTF8&iwloc=&output=embed"
-              className="absolute inset-0 w-full h-full block"
+              className="absolute inset-0 w-full h-full min-w-full min-h-full block"
               style={{ border: 0, width: '100%', height: '100%' }} 
               allowFullScreen="" 
-              loading="lazy" 
+               
               referrerPolicy="no-referrer-when-downgrade"
               title="Peta Desa Tengon"
             ></iframe>
