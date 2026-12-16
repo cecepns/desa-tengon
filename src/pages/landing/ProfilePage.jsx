@@ -403,13 +403,11 @@ const ProfilePage = () => {
             </p>
           </div>
           <div
-            data-aos="fade-up"
-            data-aos-delay="100"
             className="relative w-full h-[320px] sm:h-[480px] rounded-lg overflow-hidden shadow"
           >
             <iframe 
               src="https://maps.google.com/maps?q=Desa+Tengon,+Kecamatan+Air+Besar,+Kabupaten+Landak,+Kalimantan+Barat&t=&z=13&ie=UTF8&iwloc=&output=embed"
-              className="w-full h-full block"
+              className="absolute inset-0 w-full h-full block"
               style={{ border: 0, width: '100%', height: '100%' }} 
               allowFullScreen="" 
               loading="lazy" 
