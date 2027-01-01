@@ -260,7 +260,7 @@ const HomePage = () => {
             </h2>
             <p className="text-xl text-white/90 max-w-2xl mx-auto">
               Berbagai layanan dan informasi yang tersedia untuk masyarakat Desa
-              Ansang
+              Tengon
             </p>
           </div>
 
@@ -421,7 +421,7 @@ const HomePage = () => {
             <div className="absolute bottom-20 right-20 w-40 h-40 bg-primary-200 rounded-full blur-3xl"></div>
             <div className="absolute top-1/2 left-1/4 w-24 h-24 bg-primary-400 rounded-full blur-2xl"></div>
           </div>
-          
+
           <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             {/* Section Header */}
             <div className="text-center mb-20" data-aos="fade-up">
@@ -433,26 +433,26 @@ const HomePage = () => {
               </h2>
               <div className="w-24 h-1 bg-gradient-to-r from-primary-500 to-primary-300 mx-auto rounded-full"></div>
             </div>
-            
+
             <div className="max-w-6xl mx-auto">
               <div className="relative bg-white rounded-3xl shadow-2xl overflow-hidden border border-primary-100" data-aos="fade-up" data-aos-delay="100">
                 {/* Decorative Top Border */}
                 <div className="h-2 bg-gradient-to-r from-primary-500 via-primary-400 to-primary-500"></div>
-                
+
                 <div className="grid grid-cols-1 lg:grid-cols-5 gap-0">
                   {/* Photo Section */}
                   <div className="lg:col-span-2 relative bg-gradient-to-br from-primary-50 to-primary-25 p-8 lg:p-12 flex flex-col items-center justify-center" data-aos="fade-right" data-aos-delay="200">
                     {/* Decorative Elements */}
                     <div className="absolute top-4 left-4 w-8 h-8 border-l-2 border-t-2 border-primary-300 rounded-tl-lg"></div>
                     <div className="absolute bottom-4 right-4 w-8 h-8 border-r-2 border-b-2 border-primary-300 rounded-br-lg"></div>
-                    
+
                     <div className="relative group">
                       {profile?.head_village_image ? (
                         <div className="relative w-56 h-56 lg:w-64 lg:h-64">
                           {/* Decorative Ring */}
                           <div className="absolute -inset-4 bg-gradient-to-r from-primary-400 to-primary-300 rounded-full opacity-20 group-hover:opacity-30 transition-opacity duration-300"></div>
                           <div className="absolute -inset-2 bg-gradient-to-r from-primary-300 to-primary-200 rounded-full opacity-30 group-hover:opacity-40 transition-opacity duration-300"></div>
-                          
+
                           {/* Photo Container */}
                           <div className="relative w-full h-full rounded-full overflow-hidden shadow-2xl border-4 border-white group-hover:scale-105 transition-transform duration-300">
                             <img
@@ -474,15 +474,15 @@ const HomePage = () => {
                         </div>
                       )}
                     </div>
-                    
+
                     {/* Quote Icon */}
                     <div className="mt-6 w-12 h-12 bg-primary-500 rounded-full flex items-center justify-center shadow-lg">
                       <svg className="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-10zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h4v10h-10z"/>
+                        <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-10zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h4v10h-10z" />
                       </svg>
                     </div>
                   </div>
-                  
+
                   {/* Content Section */}
                   <div className="lg:col-span-3 p-8 lg:p-12 flex flex-col justify-center" data-aos="fade-left" data-aos-delay="300">
                     {profile?.name_head_village && (
@@ -498,26 +498,26 @@ const HomePage = () => {
                         <div className="w-16 h-1 bg-gradient-to-r from-primary-500 to-primary-300 rounded-full"></div>
                       </div>
                     )}
-                    
+
                     {profile?.description_head_village && (
                       <div className="relative">
                         {/* Large Quote Mark */}
                         <div className="absolute -top-4 -left-2 text-6xl text-primary-200 font-serif leading-none select-none">&ldquo;</div>
-                        
+
                         <div className="relative text-primary-700 leading-relaxed pl-6">
-                          <div 
+                          <div
                             className="prose prose-lg max-w-none text-justify prose-primary prose-headings:text-primary-900 prose-p:text-primary-700 prose-p:leading-relaxed prose-strong:text-primary-800"
                             dangerouslySetInnerHTML={{ __html: profile.description_head_village }}
                           />
                         </div>
-                        
+
                         {/* Closing Quote */}
                         <div className="text-right mt-4">
                           <div className="inline-block text-4xl text-primary-200 font-serif leading-none select-none">&rdquo;</div>
                         </div>
                       </div>
                     )}
-                    
+
                     {/* Signature Line */}
                     <div className="mt-8 pt-6 border-t border-primary-100">
                       <div className="flex items-center justify-between">
@@ -527,7 +527,7 @@ const HomePage = () => {
                         </div>
                         <div className="hidden sm:block w-16 h-16 bg-gradient-to-br from-primary-100 to-primary-50 rounded-full flex items-center justify-center">
                           <svg className="w-8 h-8 text-primary-500" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
                           </svg>
                         </div>
                       </div>
@@ -552,12 +552,12 @@ const HomePage = () => {
             </p>
           </div>
           <div className="relative w-full h-[320px] sm:h-[480px] rounded-lg overflow-hidden shadow-2xl border-4 border-white">
-            <iframe 
+            <iframe
               src="https://maps.google.com/maps?q=Desa+Tengon,+Kecamatan+Air+Besar,+Kabupaten+Landak,+Kalimantan+Barat&t=&z=13&ie=UTF8&iwloc=&output=embed"
               className="absolute inset-0 w-full h-full min-w-full min-h-full block"
-              style={{ border: 0, width: '100%', height: '100%' }} 
-              allowFullScreen="" 
-               
+              style={{ border: 0, width: '100%', height: '100%' }}
+              allowFullScreen=""
+
               referrerPolicy="no-referrer-when-downgrade"
               title="Peta Desa Tengon"
             ></iframe>
@@ -882,7 +882,7 @@ const HomePage = () => {
                   <p className="text-gray-600 line-clamp-3 mb-4">
                     {item.excerpt ||
                       item.content.replace(/<[^>]*>/g, "").slice(0, 100) +
-                        "..."}
+                      "..."}
                   </p>
                   <span className="text-orange-600 font-medium inline-flex items-center">
                     Baca Selengkapnya <ArrowRight size={16} className="ml-1" />
@@ -941,8 +941,8 @@ const HomePage = () => {
                       {product.name}
                     </h3>
                     <p className="text-gray-600 line-clamp-3 mb-4">
-                      {product.description ? 
-                        product.description.replace(/<[^>]*>/g, "").slice(0, 100) + "..." : 
+                      {product.description ?
+                        product.description.replace(/<[^>]*>/g, "").slice(0, 100) + "..." :
                         "Produk berkualitas dari Desa Tengon"
                       }
                     </p>
